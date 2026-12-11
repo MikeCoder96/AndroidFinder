@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AndroidFinder" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/brand</item>
+        <item name="colorOnPrimary">#FF00315C</item>
+        <item name="colorPrimaryContainer">#FF0B4A80</item>
+        <item name="colorOnPrimaryContainer">#FFD3E4FF</item>
+        <item name="colorSecondaryContainer">#FF2A3442</item>
+        <item name="colorOnSecondaryContainer">#FFD6E3F7</item>
+        <item name="android:colorBackground">#FF0E1116</item>
+        <item name="colorSurface">#FF0E1116</item>
+        <item name="colorSurfaceContainer">#FF181C22</item>
+        <item name="colorSurfaceContainerHigh">#FF1F242B</item>
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <style name="AndroidFinder.Card" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">#FF181C22</item>
+        <item name="cardCornerRadius">24dp</item>
+        <item name="contentPadding">28dp</item>
+    </style>
+
+    <style name="AndroidFinder.SectionLabel" parent="">
+        <item name="android:textAppearance">?attr/textAppearanceLabelLarge</item>
+        <item name="android:textColor">?attr/colorPrimary</item>
+        <item name="android:layout_marginTop">20dp</item>
+        <item name="android:layout_marginBottom">8dp</item>
+    </style>
+</resources>

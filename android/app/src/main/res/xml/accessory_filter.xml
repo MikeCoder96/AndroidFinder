@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The Mac switches the tablet into Android Open Accessory mode with these strings (PROTOCOL.md). -->
+<resources>
+    <usb-accessory manufacturer="AndroidFinder" model="AndroidFinder Mac" />
+</resources>
